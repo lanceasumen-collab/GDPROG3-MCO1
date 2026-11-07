@@ -1,11 +1,10 @@
 #ifndef BATTLEMANAGER_H
 #define BATTLEMANAGER_H
 
-#include <vector>
-#include <array>
+#include <array> // Replaced <vector>
 #include <random>
 
-// Forward declared dependencies required by composition multiplicities (manages teams 1...2, turnActions list).
+// Forward declared dependencies
 class TurnAction;
 class Team;
 
@@ -14,8 +13,12 @@ private:
     Team* playerTeamPtr;
     Team* enemyTeamPtr;
     int currentTurn;
-    std::vector<TurnAction*> currentTurnActions; // List of TurnAction objects managed by BattleManager.
-    std::mt19937 rng; // Random number generator for game events (e.g., Gacha action).
+    
+    // replaced std::vector<TurnAction*> with a fixed-size array.
+    // Assuming 2 actions per turn (Player & Enemy).
+    std::array<TurnAction*, 2> turnActions; 
+    
+    std::mt19937 rng; // Random number generator
 
 public:
     BattleManager(Team& p, Team& e);
