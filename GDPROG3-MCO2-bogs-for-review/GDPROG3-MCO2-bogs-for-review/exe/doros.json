@@ -1,0 +1,88 @@
+{
+  "doromons": [
+    {
+      "id": "DORO01",
+      "name": "Doro Prime",
+      "hp": 110,
+      "atk": 30,
+      "def": 14,
+      "spd": 22,
+      "int": 16,
+      "skills": [
+        "SK01",
+        "SK04",
+        "SK07"
+      ]
+    },
+    {
+      "id": "DORO02",
+      "name": "Cidoro",
+      "hp": 130,
+      "atk": 20,
+      "def": 22,
+      "spd": 12,
+      "int": 20,
+      "skills": [
+        "SK02",
+        "SK05",
+        "SK06"
+      ]
+    },
+    {
+      "id": "DORO03",
+      "name": "Handoro",
+      "hp": 90,
+      "atk": 32,
+      "def": 12,
+      "spd": 28,
+      "int": 15,
+      "skills": [
+        "SK03",
+        "SK01",
+        "SK04"
+      ]
+    },
+    {
+      "id": "DORO04",
+      "name": "Gredoro",
+      "hp": 140,
+      "atk": 22,
+      "def": 20,
+      "spd": 15,
+      "int": 25,
+      "skills": [
+        "SK04",
+        "SK05",
+        "SK07"
+      ]
+    },
+    {
+      "id": "DORO05",
+      "name": "Madoro",
+      "hp": 105,
+      "atk": 26,
+      "def": 18,
+      "spd": 21,
+      "int": 19,
+      "skills": [
+        "SK08",
+        "SK05",
+        "SK10"
+      ]
+    },
+    {
+      "id": "DORO06",
+      "name": "Scadoro",
+      "hp": 120,
+      "atk": 29,
+      "def": 16,
+      "spd": 19,
+      "int": 22,
+      "skills": [
+        "SK09",
+        "SK03",
+        "SK07"
+      ]
+    }
+  ]
+}
