@@ -1,30 +1,31 @@
-#ifndef BATTLEMANAGER_H
-#define BATTLEMANAGER_H
-
-#include <array> // Replaced <vector>
+#pragma once
+#include <array>
 #include <random>
-
-// Forward declared dependencies
-class TurnAction;
-class Team;
+#include "Player.h"
+#include "TurnAction.h"
 
 class BattleManager {
 private:
-    Team* playerTeamPtr;
-    Team* enemyTeamPtr;
+    Player* playerPtr;
+    Player* enemyPtr;
     int currentTurn;
-    
-    // replaced std::vector<TurnAction*> with a fixed-size array.
-    // Assuming 2 actions per turn (Player & Enemy).
-    std::array<TurnAction*, 2> turnActions; 
-    
-    std::mt19937 rng; // Random number generator
+    bool isTwoPlayer;
+
+    // 2 actions per turn: index 0 = player 1, index 1 = player 2 / AI
+    std::array<TurnAction*, 2> turnActions;
+
+    std::mt19937 rng;
+
+    // Internal helpers
+    TurnAction* buildPlayerAction(Player* who);
+    TurnAction* buildSmartEnemyAction();
+    void        executeActions(TurnAction* a, TurnAction* b);
+    void        applyAction(TurnAction* ta, Player* self, Player* opponent, bool isCounter);
 
 public:
-    BattleManager(Team& p, Team& e);
-    void startBattle();
-    bool checkVictory();
-    void runTurn();
-};
+    BattleManager(Player& player, Player& enemy, bool twoPlayer = false);
 
-#endif // BATTLEMANAGER_H
+    void startBattle();
+    void runTurn();
+    bool checkVictory();
+};
