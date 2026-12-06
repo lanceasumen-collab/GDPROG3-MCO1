@@ -1,0 +1,80 @@
+{
+  "skills": [
+    {
+      "id": "SK01",
+      "name": "Ember Claw",
+      "type": "Attack",
+      "use_count": 10,
+      "power": 30,
+      "accuracy": 95
+    },
+    {
+      "id": "SK02",
+      "name": "Hydro Cannon",
+      "type": "Attack",
+      "use_count": 5,
+      "power": 50,
+      "accuracy": 80
+    },
+    {
+      "id": "SK03",
+      "name": "Thunder Bolt",
+      "type": "Attack",
+      "use_count": 8,
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "id": "SK04",
+      "name": "Sonic Rush",
+      "type": "Attack",
+      "use_count": 12,
+      "power": 25,
+      "accuracy": 100
+    },
+    {
+      "id": "SK05",
+      "name": "Healing Dew",
+      "type": "Support",
+      "use_count": 6,
+      "modifier": 0.8
+    },
+    {
+      "id": "SK06",
+      "name": "Aegis Guard",
+      "type": "Support",
+      "use_count": 4,
+      "modifier": 1.2
+    },
+    {
+      "id": "SK07",
+      "name": "Vital Surge",
+      "type": "Support",
+      "use_count": 5,
+      "modifier": 1.0
+    },
+    {
+      "id": "SK08",
+      "name": "Shadow Strike",
+      "type": "Attack",
+      "use_count": 8,
+      "power": 35,
+      "accuracy": 85
+    },
+    {
+      "id": "SK09",
+      "name": "Solar Beam",
+      "type": "Attack",
+      "use_count": 6,
+      "power": 45,
+      "accuracy": 80
+    },
+    {
+      "id": "SK10",
+      "name": "Mend Spirit",
+      "type": "Support",
+      "use_count": 5,
+      "modifier": 1.1
+    }
+  ]
+}

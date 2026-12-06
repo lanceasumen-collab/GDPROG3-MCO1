@@ -1,0 +1,28 @@
+{
+    "teams": [
+        {
+            "doromon_ids": [
+                "DORO01",
+                "DORO02",
+                "DORO03"
+            ],
+            "team_name": "Balanced Starter"
+        },
+        {
+            "doromon_ids": [
+                "DORO03",
+                "DORO05",
+                "DORO06"
+            ],
+            "team_name": "Player 1"
+        },
+        {
+            "doromon_ids": [
+                "DORO05",
+                "DORO02",
+                "DORO03"
+            ],
+            "team_name": "Player 2"
+        }
+    ]
+}

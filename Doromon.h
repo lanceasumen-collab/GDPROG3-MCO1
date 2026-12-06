@@ -1,17 +1,19 @@
 #pragma once
 #include <iostream>
-
+#include <string>
+#include <vector>
 
 
 class Doromon{
 public:
+    std::string id;
     std::string name;
-    double currentHP, maxHP;
-    double ATK, DEF, SPD, INT; //INT stands for intelligence
+    int currentHP, maxHP;
+    int ATK, DEF, SPD, INT; //INT stands for intelligence
     //constructor/s
-    Doromon(std:: string name, double HP, double ATK, double DEF, double INT, double SPD);
+    Doromon(std::string id, std:: string name, int HP, int ATK, int DEF, int INT, int SPD, 
+            const std::vector<std::string>& skills);
 
     //function/s
-    void Attack(Doromon &target);
-    void Nothing();
+    std::vector<std::string> skills;
 };
